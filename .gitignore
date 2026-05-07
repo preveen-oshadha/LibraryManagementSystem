@@ -1,0 +1,46 @@
+# =========================
+# NetBeans / Java Project
+# =========================
+
+# Build folders
+build/
+dist/
+
+# Compiled class files
+*.class
+
+# Jar files
+*.jar
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# NetBeans private settings
+nbproject/private/
+
+# Cache
+.nb-gradle/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Database backups (optional)
+*.sql.bak
+
+# Environment files
+.env
+
+# =========================
+# Ignore generated files
+# =========================
+
+hs_err_pid*
+replay_pid*
