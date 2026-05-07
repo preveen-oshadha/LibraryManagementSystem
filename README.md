@@ -322,7 +322,7 @@ This project is licensed under the **MIT License**.
 
 # 👨‍💻 Author
 
-Developed with ❤️ using Java & Object-Oriented Design Patterns.
+Developed with Preveen using Java & Object-Oriented Design Patterns.
 
 ---
 
